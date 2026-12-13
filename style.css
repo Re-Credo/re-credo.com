@@ -47,9 +47,10 @@ a{color:inherit;text-underline-offset:.2em}
 /* hero */
 .hero{min-height:100svh;display:grid;place-items:center;align-content:center;padding:84px 16px 48px;text-align:center;position:relative;isolation:isolate}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(circle at 50% 38%,#ffffff12,transparent 44%)}
-.mark{position:relative;width:min(80vw,50svh);aspect-ratio:1;perspective:900px}
-.mark picture,.mark img{position:absolute;inset:-6%;width:112%;height:112%}
-.mark .tilt{position:absolute;inset:0;transition:transform .6s var(--ease);will-change:transform}
+.mark{position:relative;width:min(80vw,50svh);aspect-ratio:1}
+.mark .frame,.mark picture{position:absolute;inset:0}
+.mark picture{inset:-6%}
+.mark img{width:100%;height:100%;object-fit:contain}
 .mark img{animation:enter 1.8s var(--ease) both,breathe 7s ease-in-out 1.8s infinite}
 h1{margin:22px 0 0;font:500 clamp(34px,7.4vw,96px)/1 var(--disp);letter-spacing:.16em;text-indent:.16em;animation:spread 2s var(--ease) .2s both}
 .role{margin:18px 0 0;font:400 clamp(11px,1.4vw,13px) var(--mono);letter-spacing:.3em;color:var(--soft);text-transform:uppercase;display:flex;align-items:center;justify-content:center;gap:14px;animation:rise 1.2s var(--ease) .7s both}
@@ -149,6 +150,7 @@ p+p{margin-top:16px}
 .btn:hover small,.btn:hover::after{color:#fff}
 .btn:hover::after{transform:translate(3px,-60%)}
 .btn.copy:hover::after{transform:translateY(-50%)}
+.btn.todo{cursor:default}.btn.todo::after{content:none}.btn.todo:hover{background:var(--panel);border-color:var(--line);color:var(--ink)}.btn.todo:hover small{color:var(--mute)}
 
 footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:26px clamp(16px,4vw,48px);border-top:1px solid var(--line);font:400 11px var(--mono);letter-spacing:.2em;color:var(--mute)}
 footer b{color:var(--red);font-weight:400}

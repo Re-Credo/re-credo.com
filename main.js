@@ -3,7 +3,7 @@
   const root = document.documentElement;
   root.classList.add('js');
   const ru = root.lang === 'ru';
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 
@@ -76,15 +76,4 @@
     secs.forEach(s => { show.observe(s); spy.observe(s); });
   } else secs.forEach(s => s.classList.add('in'));
 
-  // emblem: a slight tilt that follows the pointer (mouse only, motion allowed)
-  const tilt = $('.tilt'), hero = $('.hero');
-  if (tilt && hero && !reduce && matchMedia('(pointer: fine)').matches) {
-    let raf = 0, x = 0, y = 0;
-    hero.addEventListener('pointermove', e => {
-      const r = hero.getBoundingClientRect();
-      x = (e.clientX - r.left) / r.width - 0.5; y = (e.clientY - r.top) / r.height - 0.5;
-      if (!raf) raf = requestAnimationFrame(() => { raf = 0; tilt.style.transform = `rotateX(${(-y * 7).toFixed(2)}deg) rotateY(${(x * 9).toFixed(2)}deg)`; });
-    });
-    hero.addEventListener('pointerleave', () => { tilt.style.transform = ''; });
-  }
 })();
