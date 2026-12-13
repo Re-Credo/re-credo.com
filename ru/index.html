@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Re Credo · Сетевой инженер</title>
-<meta name="description" content="Re Credo, сетевой инженер, 7+ лет в телекоме. Коммутация L2/L3 и маршрутизация на Cisco, Juniper и Alcatel, MPLS, VPN, оптика и E1, SIP-телефония, Zabbix, серверы Linux и FreeBSD.">
+<meta name="description" content="Re Credo, сетевой инженер, 7+ лет в телекоме. BGP-стыки с международными провайдерами, 100+ узлов сети, Cisco, Juniper и ZTE, MPLS, IPsec VPN, оптика и E1, SIP-телефония, Zabbix, серверы Linux и FreeBSD.">
 <meta name="author" content="Re Credo">
 <meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
@@ -42,7 +42,7 @@
 {"@context":"https://schema.org","@graph":[
  {"@type":"WebSite","@id":"https://re-credo.com/#site","url":"https://re-credo.com/","name":"Re Credo","inLanguage":["en","ru"]},
  {"@type":"ProfilePage","@id":"https://re-credo.com/ru/#page","url":"https://re-credo.com/ru/","inLanguage":"ru","isPartOf":{"@id":"https://re-credo.com/#site"},"mainEntity":{"@id":"https://re-credo.com/#person"}},
- {"@type":"Person","@id":"https://re-credo.com/#person","name":"Re Credo","url":"https://re-credo.com/","image":"https://re-credo.com/img/icon-512.png","jobTitle":"Network engineer","worksFor":{"@type":"Organization","name":"BUZTON"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Islam Karimov Tashkent State Technical University"},"knowsAbout":["Computer networking","Cisco IOS","MPLS","OSPF","VLAN","Linux","FreeBSD","VMware ESXi","Docker","PostgreSQL","Juniper","Zabbix","SIP","pfSense","Fiber splicing","ESP32"],"sameAs":["https://t.me/Re_Credo","https://instagram.com/re.credo","https://steamcommunity.com/id/Re_Credo/","https://github.com/Re-Credo"]}
+ {"@type":"Person","@id":"https://re-credo.com/#person","name":"Re Credo","url":"https://re-credo.com/","image":"https://re-credo.com/img/icon-512.png","jobTitle":"Network engineer","worksFor":{"@type":"Organization","name":"BUZTON"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Islam Karimov Tashkent State Technical University"},"knowsAbout":["Computer networking","Cisco IOS","MPLS","BGP","OSPF","IPsec","VLAN","Linux","FreeBSD","VMware ESXi","Docker","PostgreSQL","Juniper","Zabbix","Cacti","Graylog","SIP","pfSense","Fiber splicing","ESP32"],"sameAs":["https://t.me/Re_Credo","https://instagram.com/re.credo","https://steamcommunity.com/id/Re_Credo/","https://github.com/Re-Credo"]}
 ]}
 </script>
 </head>
@@ -80,7 +80,7 @@
     </div>
     <h1>RE CREDO</h1>
     <p class="role">Сетевой инженер · 7+ лет</p>
-    <p class="stack">Коммутация L2/L3 и маршрутизация · Cisco · Juniper · Alcatel · MPLS · VPN · оптика и E1 · SIP · Zabbix</p>
+    <p class="stack">100+ узлов сети · BGP · OSPF · MPLS · IPsec / GRE · Cisco · Juniper · ZTE · Zabbix · Graylog</p>
     <div class="cta">
       <a class="pill main" href="#experience">Опыт</a>
       <a class="pill" href="#contact">Связаться</a>
@@ -91,8 +91,8 @@
     <div class="num" aria-hidden="true">01<small>ОБО МНЕ</small></div>
     <div>
       <h2 id="h-about">Сетевой инженер, 7+ лет в телекоме</h2>
-      <p class="lead">Эксплуатирую и обслуживаю сети операторов связи: опорная сеть на MPLS, VPN-каналы для бизнес-клиентов, диагностика от оптики до маршрутизации.</p>
-      <p>Работаю с L2/L3-коммутаторами и маршрутизаторами Cisco, Juniper и Alcatel, настраиваю мониторинг и контроль доступа к оборудованию, сопровождаю IP- и аналоговую телефонию. Высшее образование по информационным системам, готовлюсь к CCNA.</p>
+      <p class="lead">Отвечаю за сети операторов связи на 100+ узлов от начала до конца: BGP-стыки с международными провайдерами, опорная сеть на MPLS, VPN-каналы, мониторинг и диагностика от оптики до маршрутизации.</p>
+      <p>Работаю с L2/L3-коммутаторами и маршрутизаторами Cisco, Juniper, ZTE и Alcatel, включая восстановление прошивок, строю мониторинг и контроль доступа к оборудованию, сопровождаю IP- и аналоговую телефонию. Высшее образование по информационным системам, готовлюсь к CCNA.</p>
       <dl class="facts">
         <div><dt>Стаж</dt><dd>7+ лет<span>операторы связи</span></dd></div>
         <div><dt>Должность</dt><dd>Старший инженер<span>BUZTON</span></dd></div>
@@ -122,14 +122,16 @@
         </li>
         <li class="job">
           <span class="when">4 года</span>
-          <h3>Электромеханик, эксплуатация сети</h3>
+          <h3>Сетевой инженер</h3>
           <span class="org">АК «Узбектелеком», филиал «ГЦК»</span>
+          <span class="note">Штатная должность: электромеханик</span>
           <ul>
-            <li>Настраивал и обслуживал L2/L3-коммутаторы и маршрутизаторы.</li>
-            <li>Работал в опорной сети провайдера: MPLS с LDP поверх OSPF.</li>
-            <li>Организовывал и сопровождал VPN-каналы точка-точка для бизнес-клиентов.</li>
-            <li>VLAN, зеркалирование портов, ACL и NAT; управление оборудованием по SSH и Telnet.</li>
-            <li>Мониторил сетевую инфраструктуру, выявлял и устранял неполадки.</li>
+            <li>Отвечал за сеть из 100+ узлов от начала до конца: коммутаторы, маршрутизаторы, серверы, физический уровень, мониторинг и анализ.</li>
+            <li>Вёл eBGP- и iBGP-стыки с международными провайдерами; маршрутизация на OSPF и MPLS с LDP.</li>
+            <li>Организовывал и сопровождал международные VPN-каналы и каналы точка-точка для бизнес-клиентов на IPsec и GRE.</li>
+            <li>Обслуживал коммутаторы и маршрутизаторы Cisco, Juniper и ZTE: настройка, устранение сбоев и восстановление прошивок.</li>
+            <li>Мониторил сеть в Cacti и Zabbix и анализировал логи в Graylog, чтобы находить неисправности до того, как их заметят клиенты.</li>
+            <li>Поднял RADIUS-авторизацию доступа к оборудованию, а также NTP и ЕКВ.</li>
             <li>Вырос из сменного персонала до одного из ключевых инженеров дневной смены, обучил многих новичков.</li>
           </ul>
         </li>
@@ -143,22 +145,22 @@
       <h2 id="h-skills">Навыки</h2>
       <div class="skills">
         <div class="skill"><h3>Коммутация и маршрутизация</h3>
-          <ul class="chips"><li>L2/L3-коммутаторы</li><li>Маршрутизаторы</li><li>Cisco</li><li>Juniper</li><li>Alcatel</li><li>VLAN / 802.1Q</li><li>OSPF</li><li>MPLS / LDP</li><li>ACL</li><li>NAT</li><li>VPN</li><li>Зеркалирование портов</li></ul></div>
+          <ul class="chips"><li>L2/L3-коммутаторы</li><li>Маршрутизаторы</li><li>Cisco</li><li>Juniper</li><li>ZTE</li><li>Alcatel</li><li>Восстановление прошивок</li><li>VLAN / 802.1Q</li><li>BGP (eBGP, iBGP)</li><li>OSPF</li><li>MPLS / LDP</li><li>IPsec</li><li>GRE</li><li>VPN</li><li>ACL</li><li>NAT</li><li>Зеркалирование портов</li></ul></div>
         <div class="skill"><h3>Физика и транспорт</h3>
           <ul class="chips"><li>Сварка оптики</li><li>Потоки E1</li><li>Диагностика на физическом и логическом уровне</li></ul></div>
         <div class="skill"><h3>Телефония</h3>
           <ul class="chips"><li>SIP</li><li>SIP-шлюзы</li><li>Аналоговая телефония</li></ul></div>
         <div class="skill"><h3>Безопасность и доступ</h3>
           <ul class="chips"><li>RADIUS для доступа к оборудованию</li><li>pfSense</li><li>Kerio</li><li>nftables</li><li class="learn">Защита серверов</li></ul></div>
-        <div class="skill"><h3>Системы и мониторинг</h3>
-          <ul class="chips"><li>Zabbix</li><li>Синхронизация времени: NTP, ЕКВ</li><li>Debian Linux</li><li>FreeBSD</li><li>VMware ESXi</li><li>Docker</li><li>PostgreSQL</li><li>EVE-NG</li></ul></div>
+        <div class="skill"><h3>Мониторинг и системы</h3>
+          <ul class="chips"><li>Zabbix</li><li>Cacti</li><li>Graylog</li><li>Синхронизация времени: NTP, ЕКВ</li><li>Debian Linux</li><li>FreeBSD</li><li>VMware ESXi</li><li>Docker</li><li>PostgreSQL</li><li>EVE-NG</li></ul></div>
       </div>
       <p class="legend"><i>пунктир</i> = изучаю сейчас</p>
 
       <span class="label">Как я работаю</span>
       <div class="strengths">
         <div><b>Самостоятельность</b><p>Веду неисправность от первого сигнала до решения, сам или вместе с другими отделами и провайдерами.</p></div>
-        <div><b>Широкий профиль</b><p>От оптики и потоков E1 до маршрутизации, VPN, телефонии и серверов.</p></div>
+        <div><b>Широкий профиль</b><p>От оптики и потоков E1 до BGP, VPN, телефонии, серверов и мониторинга.</p></div>
         <div><b>Наставник</b><p>Обучил многих новых инженеров в сменном персонале.</p></div>
         <div><b>Стремление развиваться</b><p>Высшее образование, Cisco Академия, своя лаборатория и CCNA как следующий шаг.</p></div>
       </div>

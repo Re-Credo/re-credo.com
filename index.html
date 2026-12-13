@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Re Credo · Network engineer</title>
-<meta name="description" content="Re Credo, network engineer with 7+ years in telecom. L2/L3 switching and routing on Cisco, Juniper and Alcatel, MPLS, VPN, fiber and E1, SIP telephony, Zabbix, Linux and FreeBSD servers.">
+<meta name="description" content="Re Credo, network engineer with 7+ years in telecom. BGP peerings with international providers, 100+ network nodes, Cisco, Juniper and ZTE, MPLS, IPsec VPN, fiber and E1, SIP telephony, Zabbix, Linux and FreeBSD servers.">
 <meta name="author" content="Re Credo">
 <meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
@@ -43,7 +43,7 @@
 {"@context":"https://schema.org","@graph":[
  {"@type":"WebSite","@id":"https://re-credo.com/#site","url":"https://re-credo.com/","name":"Re Credo","inLanguage":["en","ru"]},
  {"@type":"ProfilePage","@id":"https://re-credo.com/#page","url":"https://re-credo.com/","inLanguage":"en","isPartOf":{"@id":"https://re-credo.com/#site"},"mainEntity":{"@id":"https://re-credo.com/#person"}},
- {"@type":"Person","@id":"https://re-credo.com/#person","name":"Re Credo","url":"https://re-credo.com/","image":"https://re-credo.com/img/icon-512.png","jobTitle":"Network engineer","worksFor":{"@type":"Organization","name":"BUZTON"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Islam Karimov Tashkent State Technical University"},"knowsAbout":["Computer networking","Cisco IOS","MPLS","OSPF","VLAN","Linux","FreeBSD","VMware ESXi","Docker","PostgreSQL","Juniper","Zabbix","SIP","pfSense","Fiber splicing","ESP32"],"sameAs":["https://t.me/Re_Credo","https://instagram.com/re.credo","https://steamcommunity.com/id/Re_Credo/","https://github.com/Re-Credo"]}
+ {"@type":"Person","@id":"https://re-credo.com/#person","name":"Re Credo","url":"https://re-credo.com/","image":"https://re-credo.com/img/icon-512.png","jobTitle":"Network engineer","worksFor":{"@type":"Organization","name":"BUZTON"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Islam Karimov Tashkent State Technical University"},"knowsAbout":["Computer networking","Cisco IOS","MPLS","BGP","OSPF","IPsec","VLAN","Linux","FreeBSD","VMware ESXi","Docker","PostgreSQL","Juniper","Zabbix","Cacti","Graylog","SIP","pfSense","Fiber splicing","ESP32"],"sameAs":["https://t.me/Re_Credo","https://instagram.com/re.credo","https://steamcommunity.com/id/Re_Credo/","https://github.com/Re-Credo"]}
 ]}
 </script>
 </head>
@@ -81,7 +81,7 @@
     </div>
     <h1>RE CREDO</h1>
     <p class="role">Network engineer · 7+ years</p>
-    <p class="stack">L2/L3 switching and routing · Cisco · Juniper · Alcatel · MPLS · VPN · fiber and E1 · SIP · Zabbix</p>
+    <p class="stack">100+ network nodes · BGP · OSPF · MPLS · IPsec / GRE · Cisco · Juniper · ZTE · Zabbix · Graylog</p>
     <div class="cta">
       <a class="pill main" href="#experience">Experience</a>
       <a class="pill" href="#contact">Contact</a>
@@ -92,8 +92,8 @@
     <div class="num" aria-hidden="true">01<small>ABOUT</small></div>
     <div>
       <h2 id="h-about">Network engineer, 7+ years in telecom</h2>
-      <p class="lead">I run and maintain carrier networks: an MPLS core, VPN channels for business clients, and troubleshooting from fiber to routing.</p>
-      <p>I work with L2/L3 switches and routers from Cisco, Juniper and Alcatel, set up monitoring and device access control, and support IP and analog telephony. I have a degree in information systems and I’m preparing for CCNA.</p>
+      <p class="lead">I run carrier networks of 100+ nodes end to end: BGP peerings with international providers, an MPLS core, VPN channels, monitoring, and troubleshooting from fiber to routing.</p>
+      <p>I work with L2/L3 switches and routers from Cisco, Juniper, ZTE and Alcatel, including firmware recovery, build monitoring and device access control, and support IP and analog telephony. I have a degree in information systems and I’m preparing for CCNA.</p>
       <dl class="facts">
         <div><dt>Experience</dt><dd>7+ years<span>telecom operators</span></dd></div>
         <div><dt>Position</dt><dd>Senior engineer<span>BUZTON</span></dd></div>
@@ -123,14 +123,16 @@
         </li>
         <li class="job">
           <span class="when">4 years</span>
-          <h3>Electromechanic, network operations</h3>
+          <h3>Network engineer</h3>
           <span class="org">Uzbektelecom JSC, GCK branch</span>
+          <span class="note">Official title: electromechanic</span>
           <ul>
-            <li>Configured and maintained L2/L3 switches and routers.</li>
-            <li>Worked in the provider’s core network: MPLS with LDP over OSPF.</li>
-            <li>Set up and supported point-to-point VPN channels for business clients.</li>
-            <li>VLANs, port mirroring, ACLs and NAT; device management over SSH and Telnet.</li>
-            <li>Monitored the network infrastructure, found and fixed faults.</li>
+            <li>Responsible for a network of 100+ nodes end to end: switches, routers, servers, the physical layer, monitoring and analysis.</li>
+            <li>Ran eBGP and iBGP peerings with international providers; routing on OSPF and MPLS with LDP.</li>
+            <li>Built and supported international and point-to-point VPN channels for business clients over IPsec and GRE.</li>
+            <li>Maintained Cisco, Juniper and ZTE switches and routers: configuration, fault recovery and firmware restore.</li>
+            <li>Monitored the network in Cacti and Zabbix and analysed logs in Graylog to find faults before customers noticed.</li>
+            <li>Set up RADIUS authorization for device access, plus NTP and coordinated time.</li>
             <li>Grew from the shift team to a key day-shift engineer and trained many newcomers.</li>
           </ul>
         </li>
@@ -144,22 +146,22 @@
       <h2 id="h-skills">Skills</h2>
       <div class="skills">
         <div class="skill"><h3>Switching and routing</h3>
-          <ul class="chips"><li>L2/L3 switches</li><li>Routers</li><li>Cisco</li><li>Juniper</li><li>Alcatel</li><li>VLAN / 802.1Q</li><li>OSPF</li><li>MPLS / LDP</li><li>ACL</li><li>NAT</li><li>VPN</li><li>Port mirroring</li></ul></div>
+          <ul class="chips"><li>L2/L3 switches</li><li>Routers</li><li>Cisco</li><li>Juniper</li><li>ZTE</li><li>Alcatel</li><li>Firmware recovery</li><li>VLAN / 802.1Q</li><li>BGP (eBGP, iBGP)</li><li>OSPF</li><li>MPLS / LDP</li><li>IPsec</li><li>GRE</li><li>VPN</li><li>ACL</li><li>NAT</li><li>Port mirroring</li></ul></div>
         <div class="skill"><h3>Physical layer and transport</h3>
           <ul class="chips"><li>Fiber splicing</li><li>E1 links</li><li>Physical and logical troubleshooting</li></ul></div>
         <div class="skill"><h3>Telephony</h3>
           <ul class="chips"><li>SIP</li><li>SIP gateways</li><li>Analog telephony</li></ul></div>
         <div class="skill"><h3>Security and access</h3>
           <ul class="chips"><li>RADIUS for device access</li><li>pfSense</li><li>Kerio</li><li>nftables</li><li class="learn">Server hardening</li></ul></div>
-        <div class="skill"><h3>Systems and monitoring</h3>
-          <ul class="chips"><li>Zabbix</li><li>Time sync: NTP, UTC</li><li>Debian Linux</li><li>FreeBSD</li><li>VMware ESXi</li><li>Docker</li><li>PostgreSQL</li><li>EVE-NG</li></ul></div>
+        <div class="skill"><h3>Monitoring and systems</h3>
+          <ul class="chips"><li>Zabbix</li><li>Cacti</li><li>Graylog</li><li>Time sync: NTP, UTC</li><li>Debian Linux</li><li>FreeBSD</li><li>VMware ESXi</li><li>Docker</li><li>PostgreSQL</li><li>EVE-NG</li></ul></div>
       </div>
       <p class="legend"><i>dashed</i> = learning now</p>
 
       <span class="label">How I work</span>
       <div class="strengths">
         <div><b>Independent</b><p>I take a fault from the first alarm to the fix, on my own or with other teams and providers.</p></div>
-        <div><b>Broad profile</b><p>From fiber and E1 links to routing, VPN, telephony and servers.</p></div>
+        <div><b>Broad profile</b><p>From fiber and E1 links to BGP, VPN, telephony, servers and monitoring.</p></div>
         <div><b>Mentor</b><p>Trained many new engineers on the shift team.</p></div>
         <div><b>Always growing</b><p>A degree, the Cisco academy, my own lab and CCNA as the next step.</p></div>
       </div>
