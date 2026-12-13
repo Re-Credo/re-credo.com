@@ -43,7 +43,7 @@
 {"@context":"https://schema.org","@graph":[
  {"@type":"WebSite","@id":"https://re-credo.com/#site","url":"https://re-credo.com/","name":"Re Credo","inLanguage":["en","ru"]},
  {"@type":"ProfilePage","@id":"https://re-credo.com/#page","url":"https://re-credo.com/","inLanguage":"en","isPartOf":{"@id":"https://re-credo.com/#site"},"mainEntity":{"@id":"https://re-credo.com/#person"}},
- {"@type":"Person","@id":"https://re-credo.com/#person","name":"Re Credo","url":"https://re-credo.com/","image":"https://re-credo.com/img/icon-512.png","jobTitle":"Network engineer","worksFor":{"@type":"Organization","name":"BUZTON"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Islam Karimov Tashkent State Technical University"},"knowsAbout":["Computer networking","Cisco IOS","MPLS","BGP","OSPF","IPsec","VLAN","Linux","FreeBSD","VMware ESXi","Docker","PostgreSQL","Juniper","Zabbix","Cacti","Graylog","SIP","pfSense","Fiber splicing","ESP32"],"sameAs":["https://t.me/Re_Credo","https://instagram.com/re.credo","https://steamcommunity.com/id/Re_Credo/","https://github.com/Re-Credo"]}
+ {"@type":"Person","@id":"https://re-credo.com/#person","name":"Re Credo","url":"https://re-credo.com/","image":"https://re-credo.com/img/icon-512.png","jobTitle":"Network engineer","worksFor":{"@type":"Organization","name":"BUZTON"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Islam Karimov Tashkent State Technical University"},"knowsAbout":["Computer networking","Cisco IOS","MPLS","BGP","OSPF","IPsec","VLAN","Linux administration","FreeBSD","RADIUS","VMware ESXi","Docker","PostgreSQL","Juniper","Zabbix","Cacti","SNMP","Graylog","Syslog","NTP","SIP","pfSense","Fiber splicing","ESP32"],"sameAs":["https://t.me/Re_Credo","https://instagram.com/re.credo","https://steamcommunity.com/id/Re_Credo/","https://github.com/Re-Credo"]}
 ]}
 </script>
 </head>
@@ -92,10 +92,10 @@
     <div class="num" aria-hidden="true">01<small>ABOUT</small></div>
     <div>
       <h2 id="h-about">Network engineer, 7+ years in telecom</h2>
-      <p class="lead">7+ years in telecom. At Uzbektelecom I maintained a carrier network of 100+ nodes: BGP peerings with international providers, an MPLS core, VPN channels, monitoring, and troubleshooting from fiber to routing. Now I’m a senior engineer and system administrator at BUZTON.</p>
-      <p>I work with L2/L3 switches and routers from Cisco, Juniper, ZTE and Alcatel, including firmware recovery, build monitoring and device access control, and support IP and analog telephony. I have a degree in information systems and finished the Cisco Academy Routing and Switching course.</p>
+      <p class="lead">At Uzbektelecom I maintained a carrier network of 100+ nodes: BGP peerings with international providers, an MPLS core, VPN channels, monitoring, and troubleshooting from fiber to routing. Now I’m a senior engineer and system administrator at BUZTON.</p>
+      <p>I work with L2/L3 switches and routers from Cisco, Juniper, ZTE and Alcatel, including firmware recovery. I administer Linux and FreeBSD servers, build monitoring and device access control, read and analyse logs, and support IP and analog telephony. I have a degree in information systems and finished the Cisco Academy Routing and Switching course.</p>
       <dl class="facts">
-        <div><dt>Experience</dt><dd>7+ years<span>telecom operators</span></dd></div>
+        <div><dt>Experience</dt><dd>7+ years<span>telecom and networks</span></dd></div>
         <div><dt>Position</dt><dd>Senior engineer / system administrator<span>BUZTON</span></dd></div>
         <div><dt>Education</dt><dd>Higher, TSTU<span>Information systems and technologies</span></dd></div>
         <div><dt>Courses</dt><dd>Cisco Routing and Switching<span>Cisco Networking Academy, Uzscinet</span></dd></div>
@@ -115,8 +115,8 @@
           <span class="org">BUZTON LLC</span>
           <ul>
             <li>Work as the company’s system administrator.</li>
-            <li>Maintain the equipment at the station and the SGM equipment.</li>
             <li>Operate and maintain the company’s network infrastructure.</li>
+            <li>Maintain the equipment at the station, L3 switches and Alcatel switches.</li>
             <li>Set up and support VPN channels.</li>
             <li>Set up RADIUS authorization for access to network equipment.</li>
             <li>Monitor the network, find and fix faults; keep network services stable and secure.</li>
@@ -134,7 +134,8 @@
             <li>eBGP and iBGP peerings with international providers; OSPF and MPLS.</li>
             <li>International and point-to-point VPN channels for business clients over IPsec and GRE.</li>
             <li>Configuration, fault fixing and firmware recovery on Cisco, Juniper and ZTE.</li>
-            <li>Network monitoring in Cacti, log analysis in Graylog.</li>
+            <li>Set up Zabbix; network monitoring in Zabbix and Cacti over SNMP, log analysis in Graylog.</li>
+            <li>Time synchronization on the network: NTP and coordinated time.</li>
             <li>Grew from the shift team to a key day-shift engineer and trained newcomers.</li>
           </ul>
         </li>
@@ -155,8 +156,10 @@
           <ul class="chips"><li>SIP</li><li>SIP gateways</li><li>Analog telephony</li></ul></div>
         <div class="skill"><h3>Security and access</h3>
           <ul class="chips"><li>RADIUS for device access</li><li>pfSense</li><li>Kerio</li><li>nftables</li><li class="learn">Server hardening</li></ul></div>
-        <div class="skill"><h3>Monitoring and systems</h3>
-          <ul class="chips"><li>Zabbix</li><li>Cacti</li><li>Graylog</li><li>Time sync: NTP, UTC</li><li>Debian Linux</li><li>FreeBSD</li><li>VMware ESXi</li><li>Docker</li><li>PostgreSQL</li><li>EVE-NG</li></ul></div>
+        <div class="skill"><h3>Monitoring and logs</h3>
+          <ul class="chips"><li>Zabbix</li><li>Cacti</li><li>SNMP</li><li>Graylog</li><li>Syslog</li><li>System logs (journald)</li><li>Time sync: NTP, UTC</li></ul></div>
+        <div class="skill"><h3>Servers and systems</h3>
+          <ul class="chips"><li>Linux administration (Debian)</li><li>FreeBSD</li><li>Several OSes in parallel</li><li>SSH</li><li>Virtualization: VMware ESXi</li><li>Docker containers</li><li>PostgreSQL basics</li><li>EVE-NG</li></ul></div>
       </div>
       <p class="legend"><i>dashed</i> = learning now</p>
 
@@ -164,7 +167,7 @@
       <div class="strengths">
         <div><b>Independent and flexible</b><p>I take a fault from the first alarm to the fix, on my own or with other teams and providers, and switch easily between network, servers and station equipment.</p></div>
         <div><b>Broad profile</b><p>From fiber and E1 links to BGP, VPN, telephony, servers and monitoring.</p></div>
-        <div><b>Mentor</b><p>Trained many new engineers on the shift team.</p></div>
+        <div><b>Mentor</b><p>Trained newcomers on the shift team at Uzbektelecom.</p></div>
         <div><b>Energy and growth</b><p>A degree, the Cisco academy and my own lab, where I keep practising new things.</p></div>
       </div>
     </div>
@@ -201,7 +204,7 @@
             <li>Debian virtual machines, Docker and PostgreSQL</li>
             <li>firewall on nftables, hardening in progress</li>
           </ul>
-          <ul class="chips" aria-label="Built with"><li>HP ProLiant</li><li>Debian</li><li>Docker</li><li>nftables</li></ul>
+          <ul class="chips" aria-label="Built with"><li>Server</li><li>Debian</li><li>Docker</li><li>nftables</li></ul>
         </article>
         <article class="card">
           <div class="head"><h3>Network lab</h3><span class="st live">running</span></div>
