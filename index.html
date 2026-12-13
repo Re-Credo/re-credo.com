@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Re Credo · Everything begins again</title>
-<meta name="description" content="Re Credo: a personal site about a new chapter. Networks, servers and hand-built hardware, a Telegram bot on my own server, and a credo to keep going even when it hurts.">
+<title>Re Credo · Network and systems engineer</title>
+<meta name="description" content="Re Credo, network and systems engineer. Cisco routing and switching, an MPLS provider network, Linux and FreeBSD servers, VMware ESXi, Docker and hand-built hardware.">
 <meta name="author" content="Re Credo">
 <meta name="theme-color" content="#000000">
 <meta name="color-scheme" content="dark">
@@ -17,25 +17,25 @@
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Re Credo">
 <meta property="og:url" content="https://re-credo.com/">
-<meta property="og:title" content="Re Credo · Everything begins again">
-<meta property="og:description" content="Believe and keep going. Even when it hurts.">
+<meta property="og:title" content="Re Credo · Network and systems engineer">
+<meta property="og:description" content="Cisco, MPLS, Linux, servers and hardware. Experience, skills and projects.">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:image" content="https://re-credo.com/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Re Credo star emblem beside the words RE CREDO, Everything begins again">
+<meta property="og:image:alt" content="The Re Credo star emblem beside the words RE CREDO, Network and systems engineer">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Re Credo · Everything begins again">
-<meta name="twitter:description" content="Believe and keep going. Even when it hurts.">
+<meta name="twitter:title" content="Re Credo · Network and systems engineer">
+<meta name="twitter:description" content="Cisco, MPLS, Linux, servers and hardware. Experience, skills and projects.">
 <meta name="twitter:image" content="https://re-credo.com/img/og-image.jpg">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="preload" href="fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/unbounded-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" type="image/avif" imagesrcset="img/emblem-800.avif 800w, img/emblem-1400.avif 1400w" imagesizes="(max-width: 700px) 96vw, 66vh" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" imagesrcset="img/emblem-800.avif 800w, img/emblem-1400.avif 1400w" imagesizes="(max-width: 700px) 90vw, 56vh" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
 <script src="lang.js" data-ru="ru/"></script>
 <script src="main.js" defer></script>
@@ -43,7 +43,7 @@
 {"@context":"https://schema.org","@graph":[
  {"@type":"WebSite","@id":"https://re-credo.com/#site","url":"https://re-credo.com/","name":"Re Credo","inLanguage":["en","ru"]},
  {"@type":"ProfilePage","@id":"https://re-credo.com/#page","url":"https://re-credo.com/","inLanguage":"en","isPartOf":{"@id":"https://re-credo.com/#site"},"mainEntity":{"@id":"https://re-credo.com/#person"}},
- {"@type":"Person","@id":"https://re-credo.com/#person","name":"Re Credo","url":"https://re-credo.com/","image":"https://re-credo.com/img/icon-512.png","knowsAbout":["Computer networking","Cisco","Linux","Servers","Docker","ESP32","Electronics"],"sameAs":["https://t.me/Re_Credo","https://instagram.com/re.credo","https://steamcommunity.com/id/Re_Credo/","https://github.com/Re-Credo"]}
+ {"@type":"Person","@id":"https://re-credo.com/#person","name":"Re Credo","url":"https://re-credo.com/","image":"https://re-credo.com/img/icon-512.png","jobTitle":"Network and systems engineer","knowsAbout":["Computer networking","Cisco IOS","MPLS","OSPF","VLAN","Linux","FreeBSD","VMware ESXi","Docker","PostgreSQL","ESP32"],"sameAs":["https://t.me/Re_Credo","https://instagram.com/re.credo","https://steamcommunity.com/id/Re_Credo/","https://github.com/Re-Credo"]}
 ]}
 </script>
 </head>
@@ -52,14 +52,14 @@
 <div class="progress" aria-hidden="true"></div>
 
 <header class="top">
-  <a class="brand" href="#top" aria-label="Re Credo, back to top"><span>RE CREDO</span></a>
+  <a class="brand" href="#top" aria-label="Re Credo, back to top">RE CREDO</a>
   <div class="hr">
     <nav class="nav" id="nav" aria-label="Sections">
       <ul class="menu">
-        <li><a href="#story">story</a></li>
-        <li><a href="#now">now</a></li>
+        <li><a href="#about">about</a></li>
+        <li><a href="#experience">experience</a></li>
+        <li><a href="#skills">skills</a></li>
         <li><a href="#projects">projects</a></li>
-        <li><a href="#credo">credo</a></li>
         <li><a href="#contact">contact</a></li>
       </ul>
     </nav>
@@ -73,49 +73,112 @@
     <div class="mark">
       <div class="tilt">
         <picture>
-          <source type="image/avif" srcset="img/emblem-800.avif 800w, img/emblem-1400.avif 1400w" sizes="(max-width: 700px) 96vw, 66vh">
-          <img src="img/emblem-1400.webp" srcset="img/emblem-800.webp 800w, img/emblem-1400.webp 1400w" sizes="(max-width: 700px) 96vw, 66vh" width="1400" height="1400" alt="The Re Credo emblem: a white brush-stroke star in a broken circle" fetchpriority="high" decoding="async">
+          <source type="image/avif" srcset="img/emblem-800.avif 800w, img/emblem-1400.avif 1400w" sizes="(max-width: 700px) 90vw, 56vh">
+          <img src="img/emblem-1400.webp" srcset="img/emblem-800.webp 800w, img/emblem-1400.webp 1400w" sizes="(max-width: 700px) 90vw, 56vh" width="1400" height="1400" alt="The Re Credo emblem: a white brush-stroke star in a broken circle" fetchpriority="high" decoding="async">
         </picture>
       </div>
     </div>
     <h1>RE CREDO</h1>
-    <p class="tag">EVERYTHING BEGINS AGAIN</p>
-    <p class="motto">Believe and keep going. Even when it hurts.</p>
-    <a class="down" href="#story" aria-label="Scroll to the story"></a>
+    <p class="role">Network &amp; systems engineer</p>
+    <p class="stack">Cisco routing and switching · MPLS provider network · Linux and FreeBSD · VMware ESXi · Docker · hardware</p>
+    <div class="cta">
+      <a class="pill main" href="#experience">Experience</a>
+      <a class="pill" href="#contact">Contact</a>
+    </div>
   </div>
 
-  <section id="story" class="rv" aria-labelledby="h-story">
-    <div class="num" aria-hidden="true">01<small>STORY</small></div>
+  <section id="about" class="rv" aria-labelledby="h-about">
+    <div class="num" aria-hidden="true">01<small>ABOUT</small></div>
     <div>
-      <h2 id="h-story">A new chapter</h2>
-      <p class="lead">Re Credo is a name I chose myself, after a long road. I will never change it.</p>
-      <p>There are hard and happy moments behind it. It means to believe and to keep going, even when it hurts. In October 2026 I opened a new chapter: Re Credo.</p>
-      <p>I want to become stronger. To prove I can do more, that I haven’t given up and can still change the world. This site is where that chapter is being built.</p>
-      <blockquote class="pull"><p>To be Re Credo is to save and to endure.</p></blockquote>
+      <h2 id="h-about">Networks, servers and hardware, end to end</h2>
+      <p class="lead">I’m a network and systems engineer with 3+ years of hands-on work in a telecom provider’s network.</p>
+      <p>I started on the shift team at a telecom operator and grew into a key day-shift engineer who trained many of the newcomers. I configured and supported Cisco equipment in a live MPLS network and built VPN channels for business clients.</p>
+      <p>Outside work I run my own server, a Cisco lab and hand-built hardware, and I’m preparing for CCNA. Re Credo is the name I work under.</p>
+      <dl class="facts">
+        <div><dt>Experience</dt><dd>3+ years<span>telecom / ISP</span></dd></div>
+        <div><dt>Focus</dt><dd>Networks and servers<span>Cisco · MPLS · Linux</span></dd></div>
+        <div><dt>Education</dt><dd>College<span>Communications</span></dd></div>
+        <div><dt>Certification</dt><dd>CCNA<span>in preparation</span></dd></div>
+        <div><dt>Languages</dt><dd>English<span>intermediate · <span class="ph">other languages</span></span></dd></div>
+      </dl>
     </div>
   </section>
 
-  <section id="now" class="rv" aria-labelledby="h-now">
-    <div class="num" aria-hidden="true">02<small>NOW</small></div>
+  <section id="experience" class="rv" aria-labelledby="h-exp">
+    <div class="num" aria-hidden="true">02<small>EXPERIENCE</small></div>
     <div>
-      <h2 id="h-now">What I’m doing now</h2>
-      <ul class="now">
-        <li><div><b>Re Credo Bot v2 is live</b><span>Rewritten from scratch and running on my own server.</span></div></li>
-        <li><div><b>Hardening my own server</b><span>The next step after launching the bot: security.</span></div></li>
-        <li><div><b>A 12-week study path</b><span>Linux, networking and CCNA preparation, from December 2026.</span></div></li>
-        <li><div><b>Electronics fundamentals</b><span>To understand the hardware I build, not just flash it.</span></div></li>
-      </ul>
+      <h2 id="h-exp">Experience</h2>
+      <ol class="jobs">
+        <li class="job">
+          <span class="when"><span class="ph">years</span></span>
+          <h3>Network engineer</h3>
+          <span class="org">Telecom operator and internet provider · <span class="ph">company</span></span>
+          <ul>
+            <li>Started on the shift team and became a key day-shift engineer.</li>
+            <li>Trained and onboarded many new engineers.</li>
+            <li>Worked in the provider’s core network: MPLS with LDP over OSPF.</li>
+            <li>Configured Cisco 2960, 3750ME, 3800, 3845 and ASR1001: VLAN tagging, port mirroring, ACLs and NAT over SSH and Telnet.</li>
+            <li>Built point-to-point VPN channels for business clients.</li>
+            <li>Worked with a RADIUS server on FreeBSD.</li>
+          </ul>
+          <ul class="chips" aria-label="Technologies"><li>Cisco IOS</li><li>MPLS / LDP</li><li>OSPF</li><li>VLAN</li><li>ACL</li><li>NAT</li><li>VPN</li><li>RADIUS</li><li>FreeBSD</li></ul>
+        </li>
+        <li class="job side">
+          <span class="when">ongoing</span>
+          <h3>Own infrastructure and lab</h3>
+          <span class="org">Personal projects</span>
+          <ul>
+            <li>Run an HP ProLiant DL360 G7 with Debian virtual machines, Docker and PostgreSQL.</li>
+            <li>Firewall on nftables; hardening the server is the current focus.</li>
+            <li>Built a Telegram bot with roles, access rights and a NAS cloud for its users.</li>
+            <li>Practise routing in an EVE-NG lab with Cisco vIOS on VMware ESXi.</li>
+            <li>Build hardware on ESP32-S3: sub-GHz radio, NFC and infrared.</li>
+          </ul>
+          <ul class="chips" aria-label="Technologies"><li>Debian</li><li>VMware ESXi</li><li>Docker</li><li>PostgreSQL</li><li>nftables</li><li>EVE-NG</li><li>ESP32-S3</li></ul>
+        </li>
+        <li class="job side">
+          <span class="when"><span class="ph">year</span></span>
+          <h3>College degree in communications</h3>
+          <span class="org"><span class="ph">college name</span></span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="skills" class="rv" aria-labelledby="h-skills">
+    <div class="num" aria-hidden="true">03<small>SKILLS</small></div>
+    <div>
+      <h2 id="h-skills">Skills</h2>
+      <div class="skills">
+        <div class="skill"><h3>Networking</h3>
+          <ul class="chips"><li>Cisco IOS</li><li>VLAN / 802.1Q</li><li>OSPF</li><li>MPLS / LDP</li><li>ACL</li><li>NAT</li><li>Port mirroring</li><li>Point-to-point VPN</li><li>RADIUS</li><li class="learn">CCNA</li></ul></div>
+        <div class="skill"><h3>Systems</h3>
+          <ul class="chips"><li>Debian Linux</li><li>FreeBSD</li><li>VMware ESXi</li><li>Docker</li><li>PostgreSQL</li><li>EVE-NG</li><li>SSH</li></ul></div>
+        <div class="skill"><h3>Security</h3>
+          <ul class="chips"><li>nftables</li><li>ACL</li><li>Roles and access rights</li><li class="learn">Server hardening</li></ul></div>
+        <div class="skill"><h3>Hardware</h3>
+          <ul class="chips"><li>Cisco 2960</li><li>Cisco 3750ME</li><li>Cisco 3800 / 3845</li><li>Cisco ASR1001</li><li>HP ProLiant DL360 G7</li><li>ESP32-S3</li><li class="learn">Electronics</li></ul></div>
+      </div>
+      <p class="legend"><i>dashed</i> = learning now</p>
+
+      <span class="label">Strengths</span>
+      <div class="strengths">
+        <div><b>Live operations</b><p>Years of shift work in a provider network, where every fault reaches real customers.</p></div>
+        <div><b>Mentor</b><p>Trained many new engineers and helped them get up to speed on the network.</p></div>
+        <div><b>End to end</b><p>From Cisco configs and servers to my own bot and hand-built devices.</p></div>
+        <div><b>Always learning</b><p>My own lab, a structured study plan and CCNA as the next step.</p></div>
+      </div>
     </div>
   </section>
 
   <section id="projects" class="rv" aria-labelledby="h-projects">
-    <div class="num" aria-hidden="true">03<small>PROJECTS</small></div>
+    <div class="num" aria-hidden="true">04<small>PROJECTS</small></div>
     <div>
       <h2 id="h-projects">Projects</h2>
       <div class="cards">
         <article class="card">
           <div class="head"><h3>Re Credo Bot</h3><span class="st live">live · v2</span></div>
-          <p>A Telegram bot written from scratch and hosted on my own hardware.</p>
+          <p>A Telegram bot written from scratch and hosted on my own server.</p>
           <ul>
             <li>owner, admins and access rights</li>
             <li>a private cloud folder for every user</li>
@@ -124,6 +187,15 @@
           </ul>
           <ul class="chips" aria-label="Built with"><li>Debian</li><li>Docker</li><li>PostgreSQL</li><li>HP ProLiant</li></ul>
           <a class="more" href="https://t.me/re_credo_bot" target="_blank" rel="noopener noreferrer">Open @re_credo_bot <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="card">
+          <div class="head"><h3>Network Lab</h3><span class="st live">running</span></div>
+          <p>My own lab for practising Cisco networking on virtual machines.</p>
+          <ul>
+            <li>routing, VLANs, NAT and ACLs</li>
+            <li>OSPF and MPLS</li>
+          </ul>
+          <ul class="chips" aria-label="Built with"><li>EVE-NG</li><li>VMware ESXi</li><li>Cisco vIOS</li></ul>
         </article>
         <article class="card">
           <div class="head"><h3>Hardware Lab</h3><span class="st wip">in progress</span></div>
@@ -136,15 +208,6 @@
           <ul class="chips" aria-label="Built with"><li>ESP32-S3</li><li>Bruce</li><li>CC1101</li><li>PN532</li><li>ILI9341</li></ul>
         </article>
         <article class="card">
-          <div class="head"><h3>Network Lab</h3><span class="st live">running</span></div>
-          <p>My own lab for practising Cisco networking on virtual machines.</p>
-          <ul>
-            <li>routing, VLANs, NAT and ACLs</li>
-            <li>OSPF and MPLS</li>
-          </ul>
-          <ul class="chips" aria-label="Built with"><li>EVE-NG</li><li>VMware ESXi</li><li>Cisco vIOS</li></ul>
-        </article>
-        <article class="card">
           <div class="head"><h3>Second-life laptop</h3><span class="st soon">planned</span></div>
           <p>An old laptop board turned into a new device or a home server.</p>
           <ul class="chips" aria-label="Topics"><li>hardware</li><li>server</li></ul>
@@ -153,54 +216,30 @@
     </div>
   </section>
 
-  <section id="toolbox" class="rv" aria-labelledby="h-toolbox">
-    <div class="num" aria-hidden="true">04<small>TOOLBOX</small></div>
+  <section id="now" class="rv" aria-labelledby="h-now">
+    <div class="num" aria-hidden="true">05<small>NOW</small></div>
     <div>
-      <h2 id="h-toolbox">What I work with</h2>
-      <div class="tools">
-        <div><h3>Networks</h3><p>Cisco IOS · VLAN · OSPF · MPLS · NAT · ACL</p></div>
-        <div><h3>Servers</h3><p>VMware ESXi · Debian · FreeBSD · Docker · PostgreSQL</p></div>
-        <div><h3>Hardware</h3><p>ESP32 · Sub-GHz · NFC · IR · HP ProLiant</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="path" class="rv" aria-labelledby="h-path">
-    <div class="num" aria-hidden="true">05<small>PATH</small></div>
-    <div>
-      <h2 id="h-path">The path</h2>
-      <ol class="tl">
-        <li><time datetime="2026-09">SEPTEMBER 2026</time><b>re-credo.com reserved</b><span>The name got its own address.</span></li>
-        <li class="hot"><time datetime="2026-10">OCTOBER 2026</time><b>A new chapter: Re Credo</b><span>The decision to rise and keep going.</span></li>
-        <li><time datetime="2026-12">DECEMBER 2026</time><b>Bot v2 live, study path started</b><span>The first big project of the new chapter.</span></li>
-        <li class="next"><span class="when">NEXT</span><b>Home server and new projects</b><span>To be continued.</span></li>
-      </ol>
-    </div>
-  </section>
-
-  <section id="credo" class="rv" aria-labelledby="h-credo">
-    <div class="num" aria-hidden="true">06<small>CREDO</small></div>
-    <div>
-      <h2 id="h-credo" class="sr">Credo</h2>
-      <blockquote class="manifest">
-        <p>Not the one who arrives as a hero, but the one who knows <em>the price of every life.</em></p>
-        <p>Stand, <em>even when everyone has fallen.</em></p>
-        <p>I haven’t given up. <em>Everything begins again.</em></p>
-      </blockquote>
+      <h2 id="h-now">Current focus</h2>
+      <ul class="now">
+        <li><div><b>CCNA preparation</b><span>A 12-week plan: Linux, networking and CCNA topics, from December 2026.</span></div></li>
+        <li><div><b>Server hardening</b><span>Locking down my own server after launching the bot.</span></div></li>
+        <li><div><b>Re Credo Bot v2</b><span>Rewritten from scratch and running in production on my server.</span></div></li>
+        <li><div><b>Electronics fundamentals</b><span>To understand the hardware I build, not just flash it.</span></div></li>
+      </ul>
     </div>
   </section>
 
   <section id="contact" class="rv" aria-labelledby="h-contact">
-    <div class="num" aria-hidden="true">07<small>CONTACT</small></div>
+    <div class="num" aria-hidden="true">06<small>CONTACT</small></div>
     <div>
-      <h2 id="h-contact">Find Re Credo</h2>
-      <p>Follow the projects and the news. The fastest way to reach me is Telegram.</p>
+      <h2 id="h-contact">Get in touch</h2>
+      <p>For work, projects or questions, the fastest way to reach me is Telegram.</p>
       <ul class="links">
         <li><a class="btn" href="https://t.me/Re_Credo" target="_blank" rel="noopener noreferrer"><small>Telegram</small>@Re_Credo</a></li>
+        <li><a class="btn" href="https://github.com/Re-Credo" target="_blank" rel="noopener noreferrer"><small>GitHub</small>Re-Credo</a></li>
+        <li><button class="btn copy" type="button" id="dc" aria-label="Copy Discord username re_credo"><small>Discord</small><span class="v">@re_credo</span></button></li>
         <li><a class="btn" href="https://instagram.com/re.credo" target="_blank" rel="noopener noreferrer"><small>Instagram</small>@re.credo</a></li>
         <li><a class="btn" href="https://steamcommunity.com/id/Re_Credo/" target="_blank" rel="noopener noreferrer"><small>Steam</small>Re_Credo</a></li>
-        <li><button class="btn copy" type="button" id="dc" aria-label="Copy Discord username re_credo"><small>Discord</small><span class="v">@re_credo</span></button></li>
-        <li><a class="btn" href="https://github.com/Re-Credo" target="_blank" rel="noopener noreferrer"><small>GitHub</small>Re-Credo</a></li>
       </ul>
       <p class="sr" id="live" role="status" aria-live="polite"></p>
     </div>
@@ -210,7 +249,7 @@
 <footer>
   <span>© <span id="yr">2026</span> RE CREDO</span>
   <a href="#top">BACK TO TOP ↑</a>
-  <span><b aria-hidden="true">●</b> RE-CREDO.COM</span>
+  <span><b aria-hidden="true">●</b> EVERYTHING BEGINS AGAIN</span>
 </footer>
 </body>
 </html>
