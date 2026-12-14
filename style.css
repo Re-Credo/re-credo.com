@@ -147,6 +147,7 @@ p+p{margin-top:16px}
 .btn small{font:400 10px var(--mono);letter-spacing:.24em;text-transform:uppercase;color:var(--mute);transition:color .25s}
 .btn::after{content:"↗";position:absolute;right:18px;top:50%;transform:translateY(-50%);color:var(--mute);transition:transform .3s var(--ease),color .25s}
 .btn.copy::after{content:"⧉"}
+.btn.mail{overflow-wrap:anywhere}.btn.mail::after{content:"@"}
 .btn:hover{background:var(--red);border-color:var(--red);color:#fff}
 .btn:hover small,.btn:hover::after{color:#fff}
 .btn:hover::after{transform:translate(3px,-60%)}
