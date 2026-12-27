@@ -1,4 +1,0 @@
-Contact: https://t.me/Re_Credo
-Expires: 2027-12-13T00:00:00.000Z
-Preferred-Languages: ru, en
-Canonical: https://re-credo.com/.well-known/security.txt
